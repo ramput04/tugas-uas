@@ -1,0 +1,2 @@
+# Prompt frontend (OpenCode)
+Baca AGENTS.md, docs/PRD.md, dan folder design/. Bangun halaman publik PRD bagian 2 dengan Blade dan Tailwind sesuai desain. Buat layout dan komponen yang dipakai ulang (navbar, footer, kartu). Menu mobile dengan Alpine.js. Sediakan migration, model, dan seeder dengan data contoh sesuai PRD bagian 5 agar halaman memakai data database. Cek tampilan pada 360 px dan 1366 px.
