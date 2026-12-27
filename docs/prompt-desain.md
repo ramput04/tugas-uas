@@ -11,5 +11,5 @@ Halaman:
 7. Login, dashboard admin, tabel CRUD, form tambah/ubah
 
 ## Catatan revisi (isi setelah dicoba, minimal dua)
-1.
-2.
+1. Beranda: menghapus statistik jumlah mahasiswa, jumlah anggota UKM, serta label berita dan pengumuman, karena datanya tidak ada di rancangan database.
+2. Direktori UKM: memperbesar tombol filter di mobile agar mudah ditekan, dan menyamakan jumlah UKM per halaman dengan desktop.

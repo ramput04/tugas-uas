@@ -1,0 +1,510 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Kegiatan (Seluler) — Portal Kemahasiswaan Universitas Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d6e4132cf096c351===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-orange': '#F97316',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'light-primary': '#001539',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A56',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#C2410C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#7C2D12',
+        'light-tertiary': '#291000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#482000',
+        'light-on-tertiary-container': '#FFDCC6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B0C6FC',
+        'dark-primary': '#B0C6FC',
+        'dark-on-primary': '#162F5B',
+        'dark-primary-container': '#102A56',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FDBA74',
+        'dark-on-secondary': '#431407',
+        'dark-secondary-container': '#9A3412',
+        'dark-on-secondary-container': '#FFEDD5',
+        'dark-tertiary': '#FDB789',
+        'dark-on-tertiary': '#4F2503',
+        'dark-tertiary-container': '#482000',
+        'dark-on-tertiary-container': '#FFDCC6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#0F172A',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#090D16',
+        'dark-surface-container-low': '#111827',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#102A56',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Navbar Seluler (Identik dengan BerandaMobile & DirektoriUkmMobile) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary relative overflow-hidden">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+            <span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-accent-orange rounded-tl-sm" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-sm text-light-primary leading-tight" data-design-text-token="title-sm">Kemahasiswaan</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant leading-tight" data-design-text-token="label-sm">Univ. Nusantara</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#login-admin" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-3 py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-md">
+            <span data-design-text-token="label-md">Masuk</span>
+          </a>
+
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav" class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Navigasi Seluler" class="border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="../beranda-mobile/BerandaMobile.html" class="px-gutter-md py-2.5 rounded-md text-light-on-surface-variant font-body text-label-lg">Beranda</a>
+          <a href="../direktori-ukm-mobile/DirektoriUkmMobile.html" class="px-gutter-md py-2.5 rounded-md text-light-on-surface-variant font-body text-label-lg">Direktori UKM</a>
+          <a href="#agenda" aria-current="page" class="px-gutter-md py-2.5 rounded-md bg-light-surface-container-low text-light-primary font-body text-label-lg">Agenda</a>
+          <a href="#berita" class="px-gutter-md py-2.5 rounded-md text-light-on-surface-variant font-body text-label-lg">Berita</a>
+          <a href="#profil" class="px-gutter-md py-2.5 rounded-md text-light-on-surface-variant font-body text-label-lg">Profil</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Header Halaman, Tab Status & Filter Dropdown -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary text-balance">
+          Agenda Kegiatan
+        </h1>
+
+        <!-- Tab Akan Datang & Selesai -->
+        <div role="tablist" aria-label="Status agenda" class="grid grid-cols-2 p-1 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" role="tab" data-status-tab-mobile="upcoming" aria-selected="true" class="status-tab-mobile py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-md text-center">
+            <span data-design-text-token="label-md">Akan Datang</span>
+          </button>
+          <button type="button" role="tab" data-status-tab-mobile="completed" aria-selected="false" class="status-tab-mobile py-2 rounded-md text-light-on-surface-variant font-body text-label-md text-center">
+            <span data-design-text-token="label-md">Selesai</span>
+          </button>
+        </div>
+
+        <!-- Filter UKM & Bulan (Dropdown) -->
+        <div class="flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Filter UKM</span>
+            <select id="filter-ukm-mobile" class="w-full px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 outline-none">
+              <option value="Semua">Semua UKM</option>
+              <option value="UKM Robotika Nusantara">UKM Robotika Nusantara</option>
+              <option value="Paduan Suara Gita Bahana">Paduan Suara Gita Bahana</option>
+              <option value="Basket &amp; Atletik UNUS">Basket &amp; Atletik UNUS</option>
+              <option value="Korps Sukarela &amp; Mapala">Korps Sukarela &amp; Mapala</option>
+              <option value="Forum Riset &amp; Debat Ilmiah">Forum Riset &amp; Debat Ilmiah</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-1">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Filter Bulan</span>
+            <select id="filter-month-mobile" class="w-full px-3 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 outline-none">
+              <option value="Semua">Semua Bulan</option>
+              <option value="Januari 2027">Januari 2027</option>
+              <option value="Februari 2027">Februari 2027</option>
+              <option value="Desember 2026">Desember 2026</option>
+              <option value="November 2026">November 2026</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <!-- Daftar Agenda & Paginasi -->
+      <section class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+        <div id="agenda-list-mobile" class="flex flex-col gap-gutter-md">
+          <!-- Agenda 1 -->
+          <article data-agenda-item-mobile data-status="upcoming" data-ukm="UKM Robotika Nusantara" data-month="Januari 2027" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md flex items-start gap-gutter-sm">
+            <div class="w-14 h-14 rounded-md bg-light-secondary-container text-light-on-secondary-container flex flex-col items-center justify-center shrink-0">
+              <span class="font-headline text-title-md leading-none tabular-nums" data-design-text-token="title-md">12</span>
+              <span class="font-body text-label-sm uppercase mt-0.5" data-design-text-token="label-sm">Jan</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">
+                Workshop Dasar Mikrokontroler &amp; Sensor
+              </h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                UKM Robotika Nusantara
+              </p>
+              <div class="flex flex-col gap-0.5 pt-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">schedule</span>
+                  <span class="tabular-nums">09.00–12.00 WIB</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span>Lab Otomasi Gedung Teknik Lt. 2</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Agenda 2 -->
+          <article data-agenda-item-mobile data-status="upcoming" data-ukm="Paduan Suara Gita Bahana" data-month="Januari 2027" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md flex items-start gap-gutter-sm">
+            <div class="w-14 h-14 rounded-md bg-light-secondary-container text-light-on-secondary-container flex flex-col items-center justify-center shrink-0">
+              <span class="font-headline text-title-md leading-none tabular-nums" data-design-text-token="title-md">18</span>
+              <span class="font-body text-label-sm uppercase mt-0.5" data-design-text-token="label-sm">Jan</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">
+                Konser Awal Tahun &amp; Resital Vokal Mahasiswa
+              </h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Paduan Suara Gita Bahana
+              </p>
+              <div class="flex flex-col gap-0.5 pt-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">schedule</span>
+                  <span class="tabular-nums">19.00–21.30 WIB</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span>Auditorium Utama Universitas Nusantara</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Agenda 3 -->
+          <article data-agenda-item-mobile data-status="upcoming" data-ukm="UKM Robotika Nusantara" data-month="Januari 2027" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md flex items-start gap-gutter-sm">
+            <div class="w-14 h-14 rounded-md bg-light-secondary-container text-light-on-secondary-container flex flex-col items-center justify-center shrink-0">
+              <span class="font-headline text-title-md leading-none tabular-nums" data-design-text-token="title-md">24</span>
+              <span class="font-body text-label-sm uppercase mt-0.5" data-design-text-token="label-sm">Jan</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">
+                Uji Coba Lintasan Robot Pemadam Api
+              </h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                UKM Robotika Nusantara
+              </p>
+              <div class="flex flex-col gap-0.5 pt-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">schedule</span>
+                  <span class="tabular-nums">13.30–16.30 WIB</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span>Aula Student Center Lt. 1</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Agenda 4 -->
+          <article data-agenda-item-mobile data-status="upcoming" data-ukm="Basket &amp; Atletik UNUS" data-month="Februari 2027" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md flex items-start gap-gutter-sm">
+            <div class="w-14 h-14 rounded-md bg-light-secondary-container text-light-on-secondary-container flex flex-col items-center justify-center shrink-0">
+              <span class="font-headline text-title-md leading-none tabular-nums" data-design-text-token="title-md">03</span>
+              <span class="font-body text-label-sm uppercase mt-0.5" data-design-text-token="label-sm">Feb</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">
+                Turnamen Basket Antar-Fakultas 2027
+              </h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Basket &amp; Atletik UNUS
+              </p>
+              <div class="flex flex-col gap-0.5 pt-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">schedule</span>
+                  <span class="tabular-nums">15.00–19.00 WIB</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">location_on</span>
+                  <span>GOR Olahraga Universitas Nusantara</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Agenda 5 (Selesai) -->
+          <article data-agenda-item-mobile data-status="completed" data-ukm="Forum Riset &amp; Debat Ilmiah" data-month="Desember 2026" hidden class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-gutter-md flex items-start gap-gutter-sm">
+            <div class="w-14 h-14 rounded-md bg-light-surface-container-low text-light-on-surface-variant flex flex-col items-center justify-center shrink-0">
+              <span class="font-headline text-title-md leading-none tabular-nums" data-design-text-token="title-md">15</span>
+              <span class="font-body text-label-sm uppercase mt-0.5" data-design-text-token="label-sm">Des</span>
+            </div>
+            <div class="flex flex-col gap-1 min-w-0">
+              <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">
+                Klinik Penulisan Proposal PKM Nasional
+              </h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Forum Riset &amp; Debat Ilmiah
+              </p>
+              <div class="flex flex-col gap-0.5 pt-1 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-outline" aria-hidden="true">schedule</span>
+                  <span class="tabular-nums">09.00–15.00 WIB</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-light-outline" aria-hidden="true">location_on</span>
+                  <span>Ruang Seminar Perpustakaan Pusat</span>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div id="agenda-empty-mobile" hidden class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center flex flex-col items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[32px] text-light-outline" aria-hidden="true">event_busy</span>
+          <p class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Tidak ada agenda yang sesuai</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ubah pilihan UKM, bulan, atau tab status agenda.</p>
+        </div>
+
+        <!-- Paginasi Seluler -->
+        <nav aria-label="Paginasi Agenda Kegiatan" class="pt-gutter-md border-t border-light-outline-variant flex flex-col items-center gap-gutter-sm">
+          <p id="agenda-pagination-info-mobile" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+            Menampilkan 1–4 dari 14 agenda
+          </p>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" disabled aria-label="Halaman sebelumnya" class="w-9 h-9 inline-flex items-center justify-center rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant opacity-50 cursor-not-allowed">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+            </button>
+            <button type="button" aria-current="page" class="w-9 h-9 rounded-md bg-light-secondary text-light-on-secondary font-body text-label-md tabular-nums">
+              <span data-design-text-token="label-md">1</span>
+            </button>
+            <button type="button" class="w-9 h-9 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md tabular-nums">
+              <span data-design-text-token="label-md">2</span>
+            </button>
+            <button type="button" class="w-9 h-9 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-body text-label-md tabular-nums">
+              <span data-design-text-token="label-md">3</span>
+            </button>
+            <button type="button" aria-label="Halaman berikutnya" class="w-9 h-9 inline-flex items-center justify-center rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </nav>
+      </section>
+    </main>
+
+    <!-- Footer Seluler (Identik dengan BerandaMobile & DirektoriUkmMobile) -->
+    <footer class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-md bg-light-primary-container border border-light-outline flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        </div>
+        <div>
+          <p class="font-headline text-title-md" data-design-text-token="title-md">Kemahasiswaan UNUS</p>
+          <p class="font-body text-body-sm text-light-inverse-primary" data-design-text-token="body-sm">Universitas Nusantara</p>
+        </div>
+      </div>
+      <p class="font-body text-body-sm text-light-inverse-primary" data-design-text-token="body-sm">
+        Gedung Student Center Lt. 1, Jl. Pendidikan Raya No. 18, Yogyakarta · kemahasiswaan@unus.ac.id
+      </p>
+      <div class="pt-gutter-sm border-t border-light-primary-container font-body text-body-sm text-light-inverse-primary">
+        © 2026 Biro Kemahasiswaan Universitas Nusantara.
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          const isHidden = nav.hasAttribute('hidden');
+          if (isHidden) {
+            nav.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            nav.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const tabs = document.querySelectorAll('.status-tab-mobile');
+      const ukmSelect = document.getElementById('filter-ukm-mobile');
+      const monthSelect = document.getElementById('filter-month-mobile');
+      const items = document.querySelectorAll('[data-agenda-item-mobile]');
+      const emptyState = document.getElementById('agenda-empty-mobile');
+      const paginationInfo = document.getElementById('agenda-pagination-info-mobile');
+      let activeStatus = 'upcoming';
+
+      function applyFilters() {
+        const ukmVal = ukmSelect ? ukmSelect.value : 'Semua';
+        const monthVal = monthSelect ? monthSelect.value : 'Semua';
+        let visibleCount = 0;
+
+        items.forEach(function (item) {
+          const matchStatus = item.getAttribute('data-status') === activeStatus;
+          const matchUkm = ukmVal === 'Semua' || item.getAttribute('data-ukm') === ukmVal;
+          const matchMonth = monthVal === 'Semua' || item.getAttribute('data-month') === monthVal;
+
+          if (matchStatus && matchUkm && matchMonth) {
+            item.removeAttribute('hidden');
+            visibleCount++;
+          } else {
+            item.setAttribute('hidden', '');
+          }
+        });
+
+        if (emptyState) {
+          if (visibleCount === 0) emptyState.removeAttribute('hidden');
+          else emptyState.setAttribute('hidden', '');
+        }
+        if (paginationInfo) {
+          paginationInfo.textContent = (activeStatus === 'upcoming' && ukmVal === 'Semua' && monthVal === 'Semua')
+            ? 'Menampilkan 1–4 dari 14 agenda'
+            : 'Menampilkan ' + visibleCount + ' agenda sesuai filter';
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeStatus = tab.getAttribute('data-status-tab-mobile');
+          tabs.forEach(function (t) {
+            const selected = t === tab;
+            t.setAttribute('aria-selected', selected ? 'true' : 'false');
+            t.className = selected
+              ? 'status-tab-mobile py-2 rounded-md bg-light-primary text-light-on-primary font-body text-label-md text-center'
+              : 'status-tab-mobile py-2 rounded-md text-light-on-surface-variant font-body text-label-md text-center';
+          });
+          applyFilters();
+        });
+      });
+
+      if (ukmSelect) ukmSelect.addEventListener('change', applyFilters);
+      if (monthSelect) monthSelect.addEventListener('change', applyFilters);
+    })();
+  </script>
+
+
+</body></html>
