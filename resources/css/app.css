@@ -8,4 +8,25 @@
 @theme {
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-headline: 'Wix Madefor Display', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-accent-orange: #F97316;
+    --color-light-primary: #001539;
+    --color-light-on-primary: #FFFFFF;
+    --color-light-primary-container: #102A56;
+    --color-light-on-primary-container: #FFFFFF;
+    --color-light-secondary: #C2410C;
+    --color-light-on-secondary: #FFFFFF;
+    --color-light-secondary-container: #FFEDD5;
+    --color-light-on-secondary-container: #7C2D12;
+    --color-light-surface: #F8FAFC;
+    --color-light-surface-container-lowest: #FFFFFF;
+    --color-light-surface-container-low: #F1F5F9;
+    --color-light-surface-container: #E2E8F0;
+    --color-light-on-surface: #0F172A;
+    --color-light-on-surface-variant: #475569;
+    --color-light-outline: #64748B;
+    --color-light-outline-variant: #CBD5E1;
+    --color-light-inverse-primary: #B0C6FC;
 }
