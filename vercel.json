@@ -9,13 +9,14 @@
   "routes": [
     {
       "src": "/(build/.*|favicon\\.ico|robots\\.txt)",
-      "dest": "/public/$1"
+      "dest": "/$1"
     },
     {
       "src": "/(.*)",
       "dest": "/api/index.php"
     }
   ],
+  "outputDirectory": "public",
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
